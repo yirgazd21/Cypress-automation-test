@@ -1,4 +1,22 @@
-{
-    "username":"tomsmith",
-    "password":"SuperSecretPassword!"
-}
+[
+  {
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected": "You logged into a secure area!"
+  },
+  {
+    "username": "invaliduser",
+    "password": "SuperSecretPassword!",
+    "expected": "Your username is invalid!"
+  },
+  {
+    "username": "tomsmith",
+    "password": "SuperSecretPassword!",
+    "expected": "You logged into a secure area!"
+  },
+  {
+    "username": "invaliduser",
+    "password": "wrongpassword",
+    "expected": "Your username is invalid!"
+  }
+]
